@@ -1,0 +1,35 @@
+/*------------ header ---------------- */
+@forward "header" hide $size, $speed, $peakopacity;
+/*------------ footer ---------------- */
+@forward "footer";
+/*------------ tabs ---------------- */
+@forward "tabs";
+/*------------ button ---------------- */
+@forward "button";
+/*------------ range slider ---------------- */
+@forward "range-slider";
+/*------------ form ---------------- */
+@forward "form";
+/*------------ slider ---------------- */
+@forward "slider";
+/*------------ off canvas ---------------- */
+@forward "pop-up";
+/*------------ product ---------------- */
+@forward "course";
+/*------------ blog ---------------- */
+@forward "blog";
+/*------------ testimonial ---------------- */
+@forward "testimonial";
+/*------------ accordion ---------------- */
+@forward "accordion";
+/*------------ shop ---------------- */
+@forward "shop";
+/*------------ map ---------------- */
+@forward "map";
+/*------------ animation ---------------- */
+@forward "animation" hide $size, $speed, $peakopacity;
+/*------------ zoom ---------------- */
+@forward "zoom";
+/*------------ nice-select ---------------- */
+@forward "nice-select";
+
